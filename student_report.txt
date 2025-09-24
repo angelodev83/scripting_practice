@@ -1,0 +1,15 @@
+=== Student YAML & Dockerfile Report ===
+
+✅ YAML valid for exercise.yaml
+User: Alice, Role: admin
+User: Bob, Role: editor
+
+✅ YAML valid for docker-compose.yaml
+Service: app, Image: null
+
+❌ Error in github-actions.yaml: 'jobs' key must exist in GitHub Actions workflow.
+
+❌ Dockerfile errors:
+- Missing WORKDIR instruction
+- Missing CMD instruction
+- FROM should come before WORKDIR

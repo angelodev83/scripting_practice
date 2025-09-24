@@ -1,0 +1,31 @@
+# check instruction on the file #GitactionsRDME.md for instructions.
+# run node_check_yaml_js to check if you wrote it well, don't copy code, it's your resposibility not to do it.
+# ask teachers if you get stuck.
+
+# exercise 1 goes here:
+
+name: Node.js CI
+
+on:
+  push:
+    branches:
+      -
+
+
+
+
+
+
+
+# exercise 2 goes here
+
+
+
+
+
+
+# exercise 3 goes here
+
+
+
+# extra challenge, run scripts for real if you can. this exercise is for writing only.

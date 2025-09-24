@@ -1,0 +1,36 @@
+# please read "ComposeREADME.md" for instructions
+# do not copy paste code, it's your responsibility to write it.
+
+# exercise 1 :
+# hint: verify index.js exists
+
+services:
+  app:
+    image:
+
+# Start coding here:
+
+
+
+
+
+
+
+
+#exercise 2:
+#hint: check ComposeREAD.md you need to edit or create index.js
+# start with services, follow instructions.
+# run node check_yaml.js to verify syntax is ok.
+
+
+
+
+# exercise 3: read instructions on ComposeREAD.md
+# start with services
+
+
+
+
+
+# challenge! this scripts are for practicing syntax but
+# we welcome you to run it and create! 
